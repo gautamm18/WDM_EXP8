@@ -75,5 +75,9 @@ else:
 ```
 
 ### Output:
+<img width="1588" height="916" alt="image" src="https://github.com/user-attachments/assets/68337fa4-40ac-4466-88ad-2f06aa402263" />
+
+<img width="1698" height="1018" alt="image" src="https://github.com/user-attachments/assets/54674b2d-8242-405c-8ed8-96f3d79e34c8" />
 
 ### Result:
+Thus Web Scraping on Amazon using (beautifulsoup) Python is implemented.
